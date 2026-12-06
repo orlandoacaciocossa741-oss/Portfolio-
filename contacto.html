@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto - Orlando Acacio Cossa</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+    <header>
+        <h1>Contacto</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Início</a> |
+        <a href="habilidades.html">Habilidades</a> |
+        <a href="projectos.html">Projectos</a> |
+        <a href="contacto.html">Contacto</a>
+    </nav>
+
+    <main>
+        <h2>Formulário de contacto</h2>
+
+        <!-- FORMULÁRIO SIMPLES
+             <form> = abre o formulário
+             <label> = texto que explica o campo
+             <input> = caixa de uma linha (type="text" texto, type="email" email)
+             <textarea> = caixa grande para a mensagem
+             <button> = botão de enviar
+             required = campo obrigatório -->
+        <!-- FORMULÁRIO SIMPLES
+             <form> = abre o formulário
+             <input> = caixa de uma linha para escrever
+             <textarea> = caixa grande para a mensagem
+             <button> = botão de enviar -->
+        <form>
+            Nome: <br>
+            <input type="text"> <br> <br>
+
+            Email: <br>
+            <input type="text"> <br> <br>
+
+            Mensagem: <br>
+            <textarea rows="5" cols="40"></textarea> <br> <br>
+
+            <button>Enviar</button>
+        </form>
+
+        <hr>
+
+        <h2>Redes sociais</h2>
+        <!-- target="_blank" abre o link num novo separador.
+             NOTA: troca pelos teus links reais! -->
+        <p>
+            <a href="https://github.com/" target="_blank">GitHub</a> |
+            <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a> |
+            <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+        </p>
+
+        <hr>
+
+        <h2>Horário de disponibilidade</h2>
+
+        <!-- TABELA: 4 colunas e 5 linhas
+             border = borda | align = alinhamento | bgcolor = cor de fundo -->
+        <table border="2" align="center" bgcolor="lightgreen" cellpadding="8">
+            <tr>
+                <th>Dia</th>
+                <th>Início</th>
+                <th>Fim</th>
+                <th>Observação</th>
+            </tr>
+            <tr>
+                <td>Segunda-feira</td>
+                <td>14:00</td>
+                <td>18:00</td>
+                <td>Disponível</td>
+            </tr>
+            <tr>
+                <td>Quarta-feira</td>
+                <td>14:00</td>
+                <td>18:00</td>
+                <td>Disponível</td>
+            </tr>
+            <tr>
+                <td>Sexta-feira</td>
+                <td>08:00</td>
+                <td>12:00</td>
+                <td>Disponível</td>
+            </tr>
+            <tr>
+                <td>Sábado</td>
+                <td>--</td>
+                <td>--</td>
+                <td>Indisponível</td>
+            </tr>
+        </table>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Orlando Acacio Cossa - ITEC</p>
+    </footer>
+</body>
+
+</html>
